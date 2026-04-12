@@ -1,0 +1,42 @@
+# Quick Start Guide
+
+Get your first private flow running in less than 2 minutes. This guide covers the basic setup from initial launch to your first artifact export.
+
+<Callout type="info">
+This guide assumes you are using the **ArielFlow Cloud** (Hosted) setup for the fastest initial experience.
+</Callout>
+
+## Installation
+
+Since ArielFlow is a progressive web platform, there is no installation required to start. Simply:
+
+<Step number="01" title="Launch the Editor">
+Navigate to the [Editor](/editor). You will see a clean canvas with a single "Start" node.
+</Step>
+
+<Step number="02" title="Define your Intent">
+In the AI bar at the bottom, type your first architectural intent.
+<CodeBlock language="Prompt" code="Create a login flow that checks for 2FA and handles account lockout after 3 failed attempts." />
+</Step>
+
+<Step number="03" title="Sync & Review">
+Watch as the graph updates instantly. Review the **Mermaid** tab in the top-center to see the generated syntax.
+</Step>
+
+---
+
+## Configuration
+
+If you want to move beyond the cloud and use your own infrastructure, follow these steps:
+
+1. Go to the [Privacy Dashboard](/sovereignty).
+2. Click **Connect Infrastructure**.
+3. Input your local Ollama port (default: `11434`) and your Supabase credentials.
+
+<Callout type="warning" title="OLLAMA CONNECTIVITY">
+Ensure you have enabled CORs in your Ollama configuration if you are running the web app via a different domain than your local server.
+</Callout>
+
+---
+
+**Next**: Understand how ArielFlow manages [Core Concepts](/docs/concepts).

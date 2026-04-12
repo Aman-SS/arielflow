@@ -1,0 +1,36 @@
+# Core Concepts
+
+Understanding the underlying architecture of ArielFlow is key to mastering private planning. We rely on three fundamental concepts: **Adapters**, **Blueprints**, and **Artifacts**.
+
+## 1. Adapters
+
+Adapters are the bridge between ArielFlow's UI and your chosen infrastructure. They handle the "Work" and "Storage".
+
+- **Inference Adapter**: Connects to the LLM (OpenAI, Ollama, etc.) to process natural language into logic.
+- **Persistence Adapter**: Handles where your diagrams are saved (Supabase, Postgres, Local JSON).
+
+<Callout type="info" title="ADAPTER ISOLATION">
+ArielFlow is built using a "Provider Agnostic" interface. This mean you can swap an OpenAI adapter for a Local Ollama adapter without losing any data.
+</Callout>
+
+## 2. Blueprints
+
+A **Blueprint** is the raw, serialized state of your flow. It contains the node positions, logic relations, and AI history. Blueprints are stored as JSON but are designed to be human-readable.
+
+## 3. Artifacts
+
+Artifacts are the **outputs** of your planning session. While Blueprints are for the app, Artifacts are for the real world.
+
+- **Mermaid Artifacts**: Used for high-level documentation and GitHub visualization.
+- **Markdown Artifacts**: Used for execution lists and AI context stuffing.
+
+<CodeBlock language="JSON" code='{
+  "id": "flow_882",
+  "version": "1.0.0",
+  "type": "flowchart",
+  "nodes": [...]
+}' />
+
+---
+
+**Next**: Mastering the [Mermaid Syntax](/docs/mermaid).

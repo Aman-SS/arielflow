@@ -1,0 +1,14 @@
+{
+  "name": "arielflow",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=@arielflow/web",
+    "build": "npm run build --workspaces",
+    "lint": "npm run lint --workspaces",
+    "docs": "npm run start --workspace=@arielflow/docs"
+  }
+}

@@ -1,0 +1,47 @@
+# Mermaid Syntax
+
+ArielFlow uses **Mermaid.js** as its primary visual engine. Understanding the syntax allows you to manually override AI suggestions and fine-tune your diagrams.
+
+## Primary Visual Syntax
+
+ArielFlow supports the full Mermaid.js specification. Below are the most common constructs used by the ArielFlow AI.
+
+### Flowcharts & Architecture
+The default view for mapping systems and processes. Use `graph TD` (Top-Down) or `graph LR` (Left-Right).
+<CodeBlock language="Mermaid" code={`graph LR
+  subgraph Cloud
+  A[API] --> B[(DB)]
+  end
+  C[User] --> A`} />
+
+### Sequence Diagrams
+Ideal for depicting chronological interactions between system components.
+<CodeBlock language="Mermaid" code={`sequenceDiagram
+  User->>App: Login
+  App->>Auth: Verify
+  Auth-->>User: Token`} />
+
+### ER & Class Diagrams
+Model your data structures and object relationships directly within the blueprint editor.
+<CodeBlock language="Mermaid" code={`erDiagram
+  USER ||--o{ POST : writes
+  POST ||--|{ COMMENT : receives`} />
+
+### Advanced Planning
+ArielFlow also supports high-level project and logic mapping:
+- **Mindmaps**: For rapid brainstorming and core logic trees.
+- **Gantt Charts**: For project scheduling and deployment timelines.
+- **Git Graphs**: For visualizing branching strategies.
+- **C4 Architecture**: For high-level system context mapping.
+
+<Callout type="tip" title="AUTO-THEMING">
+ArielFlow automatically translates these diagrams to match your browser's theme settings. Switching between Light, Dark, or System mode will instantly re-skin your diagrams for optimal visibility.
+</Callout>
+
+## Interactive Canvas
+
+The **Graph View** is fully interactive. You can pan, zoom, and re-center your architecture at any time. When switching between templates in the sidebar, ArielFlow automatically re-centers the view to ensure your new blueprint is immediately in focus.
+
+---
+
+**Next**: Explore the [Next.js Adapter Integration](/docs/nextjs).
